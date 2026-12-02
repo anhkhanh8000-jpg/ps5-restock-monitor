@@ -8,6 +8,7 @@ DISCORD_WEBHOOK = os.getenv("DISCORD_WEBHOOK_URL")
 PRODUCTS = {
     "PS5 Pro bản thường": os.getenv("PS5_PRO_URL"),
     "PS5 Pro 30th Anniversary": os.getenv("PS5_30TH_URL"),
+    "PS5 Pro Rakuten": "https://books.rakuten.co.jp/rb/18470076/",
 }
 
 CHECK_INTERVAL = 300  # 5 phút
