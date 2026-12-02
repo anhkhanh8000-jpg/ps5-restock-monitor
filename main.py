@@ -61,6 +61,7 @@ def check_amazon(name, url):
             "在庫切れ",
             "現在在庫切れです",
             "入荷予定はありません",
+            "ご注文できない商品", 
         ]
 
         # Các dấu hiệu có hàng
@@ -69,7 +70,9 @@ def check_amazon(name, url):
             "今すぐ買う",
             "add to cart",
             "buy now",
-        ]
+            "在庫あり",
+        
+]
 
         if any(word.lower() in html for word in unavailable):
             return False
